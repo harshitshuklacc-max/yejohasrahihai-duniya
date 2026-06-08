@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-navy-dark text-white antialiased; }
+}
+@layer components {
+  .btn-primary { @apply bg-accent-cyan text-navy-dark font-semibold px-6 py-3 rounded-lg hover:bg-accent-blue transition-all duration-300; }
+  .btn-outline { @apply border-2 border-accent-cyan text-accent-cyan font-semibold px-6 py-3 rounded-lg hover:bg-accent-cyan hover:text-navy-dark transition-all duration-300; }
+  .card-premium { @apply bg-navy-light/50 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:border-accent-cyan/30 transition-all duration-300; }
+  .input-field { @apply w-full bg-navy-dark border border-white/20 rounded-lg px-4 py-3 text-white placeholder:text-white/40 focus:border-accent-cyan focus:outline-none transition-colors; }
+  .section-title { @apply text-3xl md:text-4xl font-bold text-white mb-2; }
+  .section-subtitle { @apply text-accent-cyan text-lg mb-8; }
+}
